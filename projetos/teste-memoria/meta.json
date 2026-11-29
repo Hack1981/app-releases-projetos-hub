@@ -1,0 +1,45 @@
+{
+  "slug": "teste-memoria",
+  "nome": "Teste Memoria",
+  "tipo": "app",
+  "mini_descricao": "upload grande",
+  "descricao": "",
+  "desenvolvedor": "",
+  "subpasta": null,
+  "site": "",
+  "icone": null,
+  "capa": null,
+  "plataformas": [
+    "Android"
+  ],
+  "tags": [],
+  "versao_atual": "1.0",
+  "publicado": false,
+  "destaque": false,
+  "downloads": 0,
+  "criado_em": "2026-11-29T20:44:24.333033+00:00",
+  "atualizado_em": "2026-11-29T20:44:34.005761+00:00",
+  "versoes": [
+    {
+      "versao": "1.0",
+      "pasta": "versoes/1.0",
+      "principal": true,
+      "notas": "",
+      "tamanho_bytes": 6291456,
+      "downloads": 0,
+      "publicada_em": "2026-11-29T20:44:24.333033+00:00",
+      "arquivos": [
+        {
+          "nome": "grande.bin",
+          "rotulo": "grande.bin",
+          "plataforma": "Arquivo",
+          "tamanho_bytes": 6291456,
+          "sha256": "8621f191f552999ec317112ce2314273b3d6d200469f2fbe0def7d4230b53d90",
+          "armazenamento": "pasta",
+          "caminho": "projetos/teste-memoria/versoes/1.0/grande.bin",
+          "url": "https://raw.githubusercontent.com/Hack1981/app-releases-projetos-hub/main/projetos/teste-memoria/versoes/1.0/grande.bin"
+        }
+      ]
+    }
+  ]
+}
