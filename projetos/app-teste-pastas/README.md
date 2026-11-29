@@ -6,7 +6,6 @@ descricao completa
 
 ## Versões
 
-- `2.0.0` — 1 arquivo(s)
 - `1.0.0` (atual) — 2 arquivo(s)
 
 ---
