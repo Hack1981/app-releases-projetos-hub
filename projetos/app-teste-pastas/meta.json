@@ -18,29 +18,8 @@
   "destaque": false,
   "downloads": 1,
   "criado_em": "2026-11-29T19:32:40.693600+00:00",
-  "atualizado_em": "2026-11-29T19:34:05.744892+00:00",
+  "atualizado_em": "2026-11-29T19:34:17.071516+00:00",
   "versoes": [
-    {
-      "versao": "2.0.0",
-      "pasta": "versoes/2.0.0",
-      "principal": false,
-      "notas": "segunda versao",
-      "tamanho_bytes": 360,
-      "downloads": 1,
-      "publicada_em": "2026-11-29T19:33:26.669814+00:00",
-      "arquivos": [
-        {
-          "nome": "programa-v2.apk",
-          "rotulo": "programa-v2.apk",
-          "plataforma": "Android",
-          "tamanho_bytes": 360,
-          "sha256": "1d24f686eb16a60c2eabc35a778a6a3b820591a0ebfbe84b0130886fefb0f3bd",
-          "armazenamento": "pasta",
-          "caminho": "projetos/app-teste-pastas/versoes/2.0.0/programa-v2.apk",
-          "url": "https://raw.githubusercontent.com/Hack1981/app-releases-projetos-hub/main/projetos/app-teste-pastas/versoes/2.0.0/programa-v2.apk"
-        }
-      ]
-    },
     {
       "versao": "1.0.0",
       "pasta": "versoes/1.0.0",
