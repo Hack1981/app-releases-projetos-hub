@@ -1,0 +1,47 @@
+{
+  "slug": "teste",
+  "nome": "Teste",
+  "tipo": "app",
+  "mini_descricao": "asdasd",
+  "descricao": "asdasda",
+  "desenvolvedor": "Ângelo Silva Santos de Souza",
+  "subpasta": "android",
+  "site": "",
+  "icone": "icone.png",
+  "capa": "capa.png",
+  "plataformas": [
+    "Android"
+  ],
+  "tags": [
+    "beta"
+  ],
+  "versao_atual": "1.0.0",
+  "publicado": true,
+  "destaque": false,
+  "downloads": 0,
+  "criado_em": "2026-11-29T20:30:50.245775+00:00",
+  "atualizado_em": "2026-11-29T20:31:17.813624+00:00",
+  "versoes": [
+    {
+      "versao": "1.0.0",
+      "pasta": "versoes/1.0.0",
+      "principal": true,
+      "notas": "dasdas",
+      "tamanho_bytes": 26495730,
+      "downloads": 0,
+      "publicada_em": "2026-11-29T20:30:50.245775+00:00",
+      "arquivos": [
+        {
+          "nome": "everycine.apk",
+          "rotulo": "everycine.apk",
+          "plataforma": "Android",
+          "tamanho_bytes": 26495730,
+          "sha256": "5b43f273e69686033c0e65ed61ded73870d50e0aadd07f187ea4e7261bdf7878",
+          "armazenamento": "pasta",
+          "caminho": "projetos/teste/versoes/1.0.0/everycine.apk",
+          "url": "https://raw.githubusercontent.com/Hack1981/app-releases-projetos-hub/main/projetos/teste/versoes/1.0.0/everycine.apk"
+        }
+      ]
+    }
+  ]
+}
