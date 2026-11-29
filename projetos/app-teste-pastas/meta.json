@@ -13,17 +13,17 @@
     "Android"
   ],
   "tags": [],
-  "versao_atual": "2.0.0",
+  "versao_atual": "1.0.0",
   "publicado": true,
   "destaque": false,
   "downloads": 0,
   "criado_em": "2026-11-29T19:32:40.693600+00:00",
-  "atualizado_em": "2026-11-29T19:33:33.585990+00:00",
+  "atualizado_em": "2026-11-29T19:33:40.834377+00:00",
   "versoes": [
     {
       "versao": "2.0.0",
       "pasta": "versoes/2.0.0",
-      "principal": true,
+      "principal": false,
       "notas": "segunda versao",
       "tamanho_bytes": 360,
       "downloads": 0,
@@ -44,7 +44,7 @@
     {
       "versao": "1.0.0",
       "pasta": "versoes/1.0.0",
-      "principal": false,
+      "principal": true,
       "notas": "primeira versao",
       "tamanho_bytes": 790,
       "downloads": 0,
