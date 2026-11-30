@@ -1,0 +1,48 @@
+{
+  "slug": "cine-nova",
+  "nome": "Cine Nova",
+  "tipo": "app",
+  "mini_descricao": "Filmes, Seríes, Animes, Desenhos infantis e canais de tv abertos e fechados totalmente gratís",
+  "descricao": "O CineNova foi criado para reunir em um só lugar filmes, séries, animes, desenhos infantis e canais de TV abertos e fechados. A nossa ideia é simples: entregar o máximo de entretenimento possível de um jeito fácil, rápido e direto na sua tela, sem enrolação e sem pesar no bolso.",
+  "desenvolvedor": "Ângelo Silva Santos de Souza",
+  "subpasta": "android",
+  "site": "",
+  "pagina": "https://hub-ai-rho.vercel.app/app/cine-nova",
+  "icone": "icone.png",
+  "capa": "capa.png",
+  "plataformas": [
+    "Android"
+  ],
+  "tags": [
+    "gratís"
+  ],
+  "versao_atual": "1.0.0",
+  "publicado": true,
+  "destaque": false,
+  "downloads": 0,
+  "criado_em": "2026-11-30T20:40:35.214656+00:00",
+  "atualizado_em": "2026-11-30T20:40:40.897724+00:00",
+  "versoes": [
+    {
+      "versao": "1.0.0",
+      "pasta": "versoes/1.0.0",
+      "principal": true,
+      "notas": "Primeira versão",
+      "tamanho_bytes": 102268,
+      "downloads": 0,
+      "publicada_em": "2026-11-30T20:40:35.214656+00:00",
+      "arquivos": [
+        {
+          "nome": "IMG-20261130-WA0000.jpg",
+          "rotulo": "IMG-20261130-WA0000.jpg",
+          "plataforma": "Imagem",
+          "tamanho_bytes": 102268,
+          "sha256": "22b335aecd858f85960acc6a0f703d52e62b67e63506ec372d90e297af97ab77",
+          "armazenamento": "pasta",
+          "caminho": "projetos/cine-nova/versoes/1.0.0/IMG-20261130-WA0000.jpg",
+          "url": "https://raw.githubusercontent.com/Hack1981/app-releases-projetos-hub/main/projetos/cine-nova/versoes/1.0.0/IMG-20261130-WA0000.jpg"
+        }
+      ]
+    }
+  ]
+}
