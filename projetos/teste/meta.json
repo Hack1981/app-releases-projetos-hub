@@ -7,6 +7,7 @@
   "desenvolvedor": "Ângelo Silva Santos de Souza",
   "subpasta": "android",
   "site": "",
+  "pagina": "http://127.0.0.1:8080/app/teste",
   "icone": "icone.png",
   "capa": "capa.png",
   "plataformas": [
@@ -16,11 +17,11 @@
     "beta"
   ],
   "versao_atual": "1.0.0",
-  "publicado": true,
+  "publicado": false,
   "destaque": false,
-  "downloads": 1,
+  "downloads": 2,
   "criado_em": "2026-11-29T20:30:50.245775+00:00",
-  "atualizado_em": "2026-11-29T20:49:48.806861+00:00",
+  "atualizado_em": "2026-11-30T11:31:01.654763+00:00",
   "versoes": [
     {
       "versao": "1.0.0",
@@ -28,7 +29,7 @@
       "principal": true,
       "notas": "dasdas",
       "tamanho_bytes": 26495730,
-      "downloads": 1,
+      "downloads": 2,
       "publicada_em": "2026-11-29T20:30:50.245775+00:00",
       "arquivos": [
         {
