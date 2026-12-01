@@ -4,7 +4,7 @@
 
 ## Versões
 
-- `0.0.1` (atual) — 0 arquivo(s)
+- `0.0.1` (atual) — 1 arquivo(s)
 
 ---
 Gerado automaticamente pelo painel do hub.
