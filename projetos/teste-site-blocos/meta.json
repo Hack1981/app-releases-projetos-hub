@@ -1,0 +1,35 @@
+{
+  "slug": "teste-site-blocos",
+  "nome": "Teste Site Blocos",
+  "tipo": "site",
+  "mini_descricao": "",
+  "descricao": "",
+  "desenvolvedor": "",
+  "subpasta": null,
+  "site": "https://example.com",
+  "pagina": "http://127.0.0.1:8099/app/teste-site-blocos",
+  "icone": null,
+  "capa": null,
+  "plataformas": [
+    "Site"
+  ],
+  "tags": [],
+  "versao_atual": "1.0",
+  "publicado": false,
+  "destaque": false,
+  "downloads": 0,
+  "criado_em": "2026-12-01T21:47:58.958930+00:00",
+  "atualizado_em": "2026-12-01T21:48:03.028398+00:00",
+  "versoes": [
+    {
+      "versao": "1.0",
+      "pasta": "versoes/1.0",
+      "principal": true,
+      "notas": "",
+      "tamanho_bytes": 0,
+      "downloads": 0,
+      "publicada_em": "2026-12-01T21:47:58.958930+00:00",
+      "arquivos": []
+    }
+  ]
+}
