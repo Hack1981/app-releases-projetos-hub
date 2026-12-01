@@ -19,17 +19,28 @@
   "destaque": false,
   "downloads": 0,
   "criado_em": "2026-12-01T21:40:48.206516+00:00",
-  "atualizado_em": "2026-12-01T21:40:52.287763+00:00",
+  "atualizado_em": "2026-12-01T21:41:33.781394+00:00",
   "versoes": [
     {
       "versao": "0.0.1",
       "pasta": "versoes/0.0.1",
       "principal": true,
       "notas": "",
-      "tamanho_bytes": 0,
+      "tamanho_bytes": 7352377,
       "downloads": 0,
       "publicada_em": "2026-12-01T21:40:48.206516+00:00",
-      "arquivos": []
+      "arquivos": [
+        {
+          "nome": "teste-blocos.bin",
+          "rotulo": "teste-blocos.bin",
+          "plataforma": "Arquivo",
+          "tamanho_bytes": 7352377,
+          "sha256": "9ee7d331b2640c752db3bcea37cb8270eaac82b833fc826b4de40483cbc7f98f",
+          "armazenamento": "pasta",
+          "caminho": "projetos/teste-envio-em-blocos/versoes/0.0.1/teste-blocos.bin",
+          "url": "https://raw.githubusercontent.com/Hack1981/app-releases-projetos-hub/main/projetos/teste-envio-em-blocos/versoes/0.0.1/teste-blocos.bin"
+        }
+      ]
     }
   ]
 }
