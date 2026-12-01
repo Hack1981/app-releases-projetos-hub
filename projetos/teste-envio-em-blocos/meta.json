@@ -1,0 +1,35 @@
+{
+  "slug": "teste-envio-em-blocos",
+  "nome": "Teste Envio em Blocos",
+  "tipo": "app",
+  "mini_descricao": "artefato de teste do envio em blocos",
+  "descricao": "",
+  "desenvolvedor": "",
+  "subpasta": null,
+  "site": "",
+  "pagina": "http://127.0.0.1:8099/app/teste-envio-em-blocos",
+  "icone": null,
+  "capa": null,
+  "plataformas": [
+    "Android"
+  ],
+  "tags": [],
+  "versao_atual": "0.0.1",
+  "publicado": false,
+  "destaque": false,
+  "downloads": 0,
+  "criado_em": "2026-12-01T21:32:39.709248+00:00",
+  "atualizado_em": "2026-12-01T21:32:43.778236+00:00",
+  "versoes": [
+    {
+      "versao": "0.0.1",
+      "pasta": "versoes/0.0.1",
+      "principal": true,
+      "notas": "",
+      "tamanho_bytes": 0,
+      "downloads": 0,
+      "publicada_em": "2026-12-01T21:32:39.709248+00:00",
+      "arquivos": []
+    }
+  ]
+}
