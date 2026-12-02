@@ -1,0 +1,48 @@
+{
+  "slug": "ddasdas",
+  "nome": "ddasdas",
+  "tipo": "app",
+  "mini_descricao": "asdasda",
+  "descricao": "asdasda",
+  "desenvolvedor": "adsads",
+  "subpasta": "android",
+  "site": "",
+  "pagina": "https://hub-ai-rho.vercel.app/app/ddasdas",
+  "icone": "icone.png",
+  "capa": "capa.png",
+  "plataformas": [
+    "Android"
+  ],
+  "tags": [
+    "dasdasda"
+  ],
+  "versao_atual": "1.0.0",
+  "publicado": true,
+  "destaque": false,
+  "downloads": 0,
+  "criado_em": "2026-12-02T13:01:35.669020+00:00",
+  "atualizado_em": "2026-12-02T13:01:40.977473+00:00",
+  "versoes": [
+    {
+      "versao": "1.0.0",
+      "pasta": "versoes/1.0.0",
+      "principal": true,
+      "notas": "asddas",
+      "tamanho_bytes": 12076,
+      "downloads": 0,
+      "publicada_em": "2026-12-02T13:01:35.669020+00:00",
+      "arquivos": [
+        {
+          "nome": "icone.png",
+          "rotulo": "icone.png",
+          "plataforma": "Imagem",
+          "tamanho_bytes": 12076,
+          "sha256": "7759aedd24d3de213faa460807d8b8995b29704b586ca27b3963010fb378bf9e",
+          "armazenamento": "pasta",
+          "caminho": "projetos/ddasdas/versoes/1.0.0/icone.png",
+          "url": "https://raw.githubusercontent.com/Hack1981/app-releases-projetos-hub/main/projetos/ddasdas/versoes/1.0.0/icone.png"
+        }
+      ]
+    }
+  ]
+}
