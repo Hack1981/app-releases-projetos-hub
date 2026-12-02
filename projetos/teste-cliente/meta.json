@@ -1,0 +1,22 @@
+{
+  "slug": "teste-cliente",
+  "nome": "Teste Cliente",
+  "tipo": "app",
+  "subpasta": null,
+  "resumo": "Projeto de teste do fluxo de publicação.",
+  "descricao": "Criado automaticamente para validar upload e exclusão.",
+  "desenvolvedor": "Teste",
+  "plataformas": [
+    "Android"
+  ],
+  "tags": [
+    "teste",
+    "automatizado"
+  ],
+  "site": null,
+  "versao_atual": null,
+  "icone": "https://raw.githubusercontent.com/Hack1981/app-releases-projetos-hub/main/projetos/teste-cliente/icone.png",
+  "capa": "https://raw.githubusercontent.com/Hack1981/app-releases-projetos-hub/main/projetos/teste-cliente/capa.png",
+  "atualizado_em": "2026-12-02T13:25:16.046167+00:00",
+  "versoes": []
+}
