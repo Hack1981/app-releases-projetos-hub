@@ -13,11 +13,24 @@
     "Gratís"
   ],
   "site": null,
-  "versao_atual": "1.0.0",
+  "versao_atual": "beta-1.1",
   "icone": "https://raw.githubusercontent.com/Hack1981/app-releases-projetos-hub/main/projetos/cine-nova/icone.png",
   "capa": "https://raw.githubusercontent.com/Hack1981/app-releases-projetos-hub/main/projetos/cine-nova/capa.png",
-  "atualizado_em": "2026-12-02T18:47:48.977483+00:00",
+  "atualizado_em": "2026-12-02T21:02:34.138950+00:00",
   "versoes": [
+    {
+      "versao": "beta-1.1",
+      "notas": "Atualização na interface",
+      "principal": true,
+      "tamanho_bytes": 16214931,
+      "arquivos": [
+        {
+          "nome": "Cine Nova.apk",
+          "url": "https://raw.githubusercontent.com/Hack1981/app-releases-projetos-hub/main/projetos/cine-nova/versoes/beta-1.1/Cine-Nova.apk",
+          "tamanho_bytes": 16214931
+        }
+      ]
+    },
     {
       "versao": "1.0.0",
       "notas": "Beta",
